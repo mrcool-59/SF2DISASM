@@ -117,7 +117,7 @@ table_EnemyDefinitions:
                 maxMp    0
                 baseAtt  9
                 baseDef  11
-                baseAgi  12
+                baseAgi  10
                 baseMov  7
                 baseresistance WIND_NONE|LIGHTNING_NONE|ICE_NONE|FIRE_NONE|NEUTRAL_NONE|STATUS_NONE
                 baseProwess    CRITICAL150_1IN32|DOUBLE_1IN32|COUNTER_1IN32
@@ -1442,7 +1442,7 @@ table_EnemyDefinitions:
                 maxMp    0
                 baseAtt  7
                 baseDef  10
-                baseAgi  10
+                baseAgi  9
                 baseMov  5
                 baseresistance WIND_NONE|LIGHTNING_NONE|ICE_NONE|FIRE_NONE|NEUTRAL_NONE|STATUS_NONE
                 baseProwess    CRITICAL150_1IN32|DOUBLE_1IN32|COUNTER_1IN32
@@ -2190,7 +2190,7 @@ table_EnemyDefinitions:
                 level    7
                 maxHp    25
                 maxMp    20
-                baseAtt  18
+                baseAtt  17
                 baseDef  12
                 baseAgi  (12+128)
                 baseMov  4

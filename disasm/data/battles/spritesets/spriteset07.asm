@@ -77,17 +77,17 @@ BattleSpriteset07:
                 combatantAiAndItem ATTACKER1, NOTHING
                 combatantBehavior NONE, 15, NONE, 15, 0, STARTING
                 
-                enemyCombatant GALAM_KNIGHT, 7, 29
+                enemyCombatant GALAM_KNIGHT, 5, 29
                 combatantAiAndItem ATTACKER1, NOTHING
                 combatantBehavior NONE, 15, NONE, 15, 0, STARTING
                 
-                enemyCombatant GALAM_MAGE, 4, 19
-                combatantAiAndItem SENTRY, NOTHING
-                combatantBehavior FOLLOW_ENEMY|0, 15, NONE, 15, 0, STARTING
-                
-                enemyCombatant GALAM_KNIGHT, 3, 19
-                combatantAiAndItem SENTRY, NOTHING
-                combatantBehavior FOLLOW_ENEMY|0, 15, NONE, 15, 0, STARTING
+				enemyCombatant GALAM_MAGE, 3, 18
+				combatantAiAndItem ATTACKER1, NOTHING
+				combatantBehavior FOLLOW_ENEMY|0, 15, NONE, 15, 0, STARTING
+
+				enemyCombatant GALAM_KNIGHT, 2, 18
+				combatantAiAndItem ATTACKER1, NOTHING
+				combatantBehavior FOLLOW_ENEMY|0, 15, NONE, 15, 0, STARTING
                 
                 ; AI Regions
                 dc.b 4
