@@ -87,7 +87,7 @@ table_EnemyDefinitions:
                 
                 unknownByte 2           ; 2: GALAM SOLDIER
                 spellPower REGULAR
-                level    2
+                level    3
                 maxHp    11
                 maxMp    0
                 baseAtt  8
@@ -112,7 +112,7 @@ table_EnemyDefinitions:
                 
                 unknownByte 3           ; 3: GALAM KNIGHT
                 spellPower REGULAR
-                level    3
+                level    4
                 maxHp    16
                 maxMp    0
                 baseAtt  9
@@ -1712,7 +1712,7 @@ table_EnemyDefinitions:
                 
                 unknownByte 67          ; 67: GALAM MAGE
                 spellPower REGULAR
-                level    3
+                level    4
                 maxHp    14
                 maxMp    5
                 baseAtt  8
@@ -1937,7 +1937,7 @@ table_EnemyDefinitions:
                 
                 unknownByte 76          ; 76: DARK CLERIC
                 spellPower REGULAR
-                level    3
+                level    4
                 maxHp    15
                 maxMp    7
                 baseAtt  11
