@@ -2190,7 +2190,7 @@ table_EnemyDefinitions:
                 level    7
                 maxHp    25
                 maxMp    20
-                baseAtt  17
+                baseAtt  16
                 baseDef  12
                 baseAgi  (12+128)
                 baseMov  4
