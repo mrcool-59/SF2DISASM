@@ -887,7 +887,7 @@ table_EnemyDefinitions:
                 
                 unknownByte 34          ; 34: CHAOS WARRIOR
                 spellPower ENHANCED
-                level    40
+                level    41
                 maxHp    76
                 maxMp    23
                 baseAtt  92
@@ -912,7 +912,7 @@ table_EnemyDefinitions:
                 
                 unknownByte 35          ; 35: REAPER
                 spellPower ENHANCED
-                level    41
+                level    43
                 maxHp    82
                 maxMp    31
                 baseAtt  60
@@ -937,7 +937,7 @@ table_EnemyDefinitions:
                 
                 unknownByte 36          ; 36: EVIL BEAST
                 spellPower ENHANCED
-                level    42
+                level    44
                 maxHp    84
                 maxMp    0
                 baseAtt  98
@@ -962,7 +962,7 @@ table_EnemyDefinitions:
                 
                 unknownByte 37          ; 37: PYROHYDRA
                 spellPower ENHANCED
-                level    44
+                level    47
                 maxHp    80
                 maxMp    0
                 baseAtt  101
@@ -987,7 +987,7 @@ table_EnemyDefinitions:
                 
                 unknownByte 38          ; 38: ZEON GUARD
                 spellPower ENHANCED
-                level    45
+                level    50
                 maxHp    130
                 maxMp    150
                 baseAtt  109
@@ -1362,7 +1362,7 @@ table_EnemyDefinitions:
                 
                 unknownByte 53          ; 53: CHAOS DRAGON
                 spellPower ENHANCED
-                level    41
+                level    43
                 maxHp    83
                 maxMp    0
                 baseAtt  93
@@ -1387,7 +1387,7 @@ table_EnemyDefinitions:
                 
                 unknownByte 54          ; 54: DEVIL GRIFFIN
                 spellPower ENHANCED
-                level    42
+                level    45
                 maxHp    89
                 maxMp    0
                 baseAtt  96
@@ -1412,7 +1412,7 @@ table_EnemyDefinitions:
                 
                 unknownByte 55          ; 55: ARCH DEMON
                 spellPower ENHANCED
-                level    44
+                level    48
                 maxHp    99
                 maxMp    65
                 baseAtt  99
@@ -1687,7 +1687,7 @@ table_EnemyDefinitions:
                 
                 unknownByte 66          ; 66: HORSEMAN
                 spellPower ENHANCED
-                level    41
+                level    44
                 maxHp    67
                 maxMp    0
                 baseAtt  58
@@ -1912,7 +1912,7 @@ table_EnemyDefinitions:
                 
                 unknownByte 75          ; 75: DEMON MASTER
                 spellPower ENHANCED
-                level    42
+                level    46
                 maxHp    73
                 maxMp    68
                 baseAtt  48
@@ -2162,7 +2162,7 @@ table_EnemyDefinitions:
                 
                 unknownByte 0           ; 85: BLUE SHAMAN
                 spellPower ENHANCED
-                level    42
+                level    45
                 maxHp    72
                 maxMp    60
                 baseAtt  64
@@ -2512,7 +2512,7 @@ table_EnemyDefinitions:
                 
                 unknownByte 0           ; 99: JAR
                 spellPower ENHANCED
-                level    12
+                level    32
                 maxHp    59
                 maxMp    0
                 baseAtt  35
@@ -2587,7 +2587,7 @@ table_EnemyDefinitions:
                 
                 unknownByte 0           ; 102: BLUE SHAMAN
                 spellPower ENHANCED
-                level    42
+                level    45
                 maxHp    72
                 maxMp    60
                 baseAtt  64
