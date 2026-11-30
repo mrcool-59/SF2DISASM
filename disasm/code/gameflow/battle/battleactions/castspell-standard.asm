@@ -143,7 +143,6 @@ spellEffect_Heal:
 spellEffect_Detox:
                 
                 module
-				movem.w d3,-(sp)
                 move.b  (a5),d0
                 jsr     GetStatusEffects	; d1 = status effects bits
                 clr.b   d2
@@ -228,11 +227,11 @@ spellEffect_Detox:
                 move.b  (a5),d0
                 jsr     SetStatusEffects
                 jsr     UpdateCombatantStats
+				
                 rts
 
     ; End of function spellEffect_Detox
 
-				movem.w (sp)+,d3
                 modend
 
 ; =============== S U B R O U T I N E =======================================
