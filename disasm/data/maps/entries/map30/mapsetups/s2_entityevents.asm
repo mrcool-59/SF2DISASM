@@ -115,13 +115,13 @@ sub_5A278:
                 txt     1729            ; "Oh, your hands are full.{N}I'll give it to you later.{W1}"
                 bra.s   return_5A2C0
 loc_5A296:
-                
+                clsTxt ; FIX
                 moveq   #0,d0
                 moveq   #ITEM_CANNON,d1
                 jsr     j_AddItem
                 sndCom  MUSIC_ITEM
 				move.w  #0,((CURRENT_SPEECH_SFX-$1000000)).w ; FIX
-                txt     1728            ; "{LEADER} is given a{N}Cannon.{W1}"
+                txt     1728            ; "{LEADER} is given a{N}Cannon." ; FIX
                 ;moveq   #100,d0
                 ;jsr     (Sleep).w
                 jsr     FadeOut_WaitForP1Input ; FIX

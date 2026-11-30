@@ -1727,7 +1727,7 @@
 1725=06BD={LEADER}, I'm  going now.{W2}{N}I hope your journey is safe{N}and uneventful.  Bye!{W1}
 1726=06BE=Thanks to you, he recovered.{W2}
 1727=06BF=We all thank you.{N}Take this gift.{W1}
-1728=06C0={LEADER} is given a{N}Cannon.{W1}
+1728=06C0={LEADER} is given a{N}Cannon.
 1729=06C1=Oh, your hands are full.{N}I'll give it to you later.{W1}
 1730=06C2=We use it to destroy large{N}rocks.{W1}
 1731=06C3=OK, guys!{N}Let's go back to Grans{N}Island!{W2}
