@@ -29,7 +29,6 @@ cs_5FB6A:       textCursor 3377
                 nextSingleText $80,ALLY_PETER ; "Wow, the ship is vibrating!{W1}"
                 setFacing 128,UP
                 nextSingleText $0,128   ; "What's going on?{W1}"
-                playSound SOUND_COMMAND_FADE_OUT
                 setDest ALLY_ZYNK,11,11
                 setDest ALLY_ZYNK,14,11
                 setDest ALLY_ZYNK,15,10
@@ -37,6 +36,7 @@ cs_5FB6A:       textCursor 3377
                 setFacing ALLY_ZYNK,DOWN
                 nextSingleText $0,ALLY_ZYNK ; "Don't worry. {W1}"
                 setActscriptWait ALLY_PETER,eas_Jump
+                playSound SOUND_COMMAND_FADE_OUT
                 nextSingleText $80,ALLY_PETER ; "But...but...{N}Woooooow!{W1}"
                 setCamDest 4,6
                 setFacing ALLY_BOWIE,UP
