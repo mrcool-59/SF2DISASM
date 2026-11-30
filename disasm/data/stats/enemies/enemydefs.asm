@@ -992,7 +992,7 @@ table_EnemyDefinitions:
                 maxMp    150
                 baseAtt  109
                 baseDef  54
-                baseAgi  64
+                baseAgi  60
                 baseMov  5
                 baseresistance WIND_NONE|LIGHTNING_NONE|ICE_NONE|FIRE_NONE|NEUTRAL_NONE|STATUS_IMMUNITY
                 baseProwess    CRITICAL_SLOW|DOUBLE_1IN16|COUNTER_1IN16
@@ -1417,7 +1417,7 @@ table_EnemyDefinitions:
                 maxMp    65
                 baseAtt  99
                 baseDef  46
-                baseAgi  61
+                baseAgi  60
                 baseMov  6
                 baseresistance WIND_WEAKNESS|LIGHTNING_WEAKNESS|ICE_MINOR|FIRE_MAJOR|NEUTRAL_NONE|STATUS_MAJOR
                 baseProwess    CRITICAL_SLOW|DOUBLE_1IN32|COUNTER_1IN16
@@ -1917,7 +1917,7 @@ table_EnemyDefinitions:
                 maxMp    68
                 baseAtt  48
                 baseDef  50
-                baseAgi  65
+                baseAgi  60
                 baseMov  6
                 baseresistance WIND_NONE|LIGHTNING_NONE|ICE_MAJOR|FIRE_NONE|NEUTRAL_NONE|STATUS_IMMUNITY
                 baseProwess    CRITICAL150_1IN32|DOUBLE_1IN32|COUNTER_1IN16
@@ -2103,7 +2103,7 @@ table_EnemyDefinitions:
                     NOTHING
                 spells &
                     HEAL|LV3, &
-                    DISPEL, &
+                    DISPEL|LV2, &
                     NOTHING, &
                     NOTHING
                 initialStatus NONE
@@ -2467,7 +2467,7 @@ table_EnemyDefinitions:
                 maxMp    150
                 baseAtt  45
                 baseDef  55
-                baseAgi  (63+128)
+                baseAgi  (60+128)
                 baseMov  6
                 baseresistance WIND_MINOR|LIGHTNING_MINOR|ICE_MAJOR|FIRE_MAJOR|NEUTRAL_NONE|STATUS_IMMUNITY
                 baseProwess    CRITICAL_MUDDLE|DOUBLE_1IN8|COUNTER_1IN4
