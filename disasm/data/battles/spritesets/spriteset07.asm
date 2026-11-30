@@ -77,7 +77,7 @@ BattleSpriteset07:
                 combatantAiAndItem ATTACKER1, NOTHING
                 combatantBehavior NONE, 15, NONE, 15, 0, STARTING
                 
-                enemyCombatant GALAM_KNIGHT, 5, 29
+                enemyCombatant GALAM_KNIGHT, 3, 29
                 combatantAiAndItem ATTACKER1, NOTHING
                 combatantBehavior NONE, 15, NONE, 15, 0, STARTING
                 
