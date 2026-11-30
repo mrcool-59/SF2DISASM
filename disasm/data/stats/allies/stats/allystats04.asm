@@ -16,6 +16,7 @@ AllyStats04:    forClass  MAGE
                     20, DISPEL, &
                     22, BLAZE|LV3, &
                     28, FREEZE|LV3, &
+                    33, DISPEL|LV2, &
                     38, BLAZE|LV4, &
 					43, FREEZE|LV4, &
                     48, MUDDLE|LV2
