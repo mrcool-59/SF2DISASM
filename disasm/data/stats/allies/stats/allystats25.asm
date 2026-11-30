@@ -11,13 +11,13 @@ AllyStats25:    forClass  MMNK
                     1, HEAL, &
                     5, HEAL|LV2, &
                     7, BLAST, &
-                    11, MUDDLE, &
+                    12, MUDDLE, &
                     18, BLAST|LV2, &
                     20, BOOST, &
-                    30, MUDDLE|LV2, &
+                    30, HEAL|LV3, &
                     33, BLAST|LV3, &
-                    36, HEAL|LV3, &
-                    39, BOOST|LV2, &
+                    36, BOOST|LV2, &
+                    40, MUDDLE|LV2, &
                     42, BLAST|LV4, &
                     45, HEAL|LV4, &
                     48, BOOST|LV3
