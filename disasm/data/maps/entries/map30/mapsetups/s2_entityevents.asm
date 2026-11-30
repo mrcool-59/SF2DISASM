@@ -120,12 +120,14 @@ loc_5A296:
                 moveq   #ITEM_CANNON,d1
                 jsr     j_AddItem
                 sndCom  MUSIC_ITEM
+				move.w  #0,((CURRENT_SPEECH_SFX-$1000000)).w ; FIX
                 txt     1728            ; "{LEADER} is given a{N}Cannon.{W1}"
-                moveq   #100,d0
-                jsr     (Sleep).w       
+                ;moveq   #100,d0
+                ;jsr     (Sleep).w
+                jsr     FadeOut_WaitForP1Input ; FIX
                 clsTxt
                 setFlg  761             ; Set after the dwarf gives Bowie the cannon
-                sndCom  SOUND_COMMAND_PLAY_PREVIOUS_MUSIC
+                ;sndCom  SOUND_COMMAND_PLAY_PREVIOUS_MUSIC
                 script  cs_5A4FE
 return_5A2C0:
                 

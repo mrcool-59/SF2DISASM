@@ -26,6 +26,7 @@ ReceiveMandatoryItem:
                 movem.l d1-d5/a0,-(sp)
                 move.w  d0,d4
                 move.w  d1,d5
+				move.w  #0,((CURRENT_SPEECH_SFX-$1000000)).w ; FIX
                 bsr.w   UpdateForce
                 lea     ((TARGETS_LIST-$1000000)).w,a0
                 move.w  ((TARGETS_LIST_LENGTH-$1000000)).w,d3
@@ -61,7 +62,7 @@ ReceiveMandatoryItem:
                 sndCom  MUSIC_ITEM
                 txt     215             ; "{NAME} discarded{N}the {ITEM} and{N}picked up the {ITEM}."
                 jsr     FadeOut_WaitForP1Input
-                jsr     (WaitForPlayerInput).w
+                ;jsr     (WaitForPlayerInput).w ; FIX
                 clsTxt
                 moveq   #2,d0
                 bra.s   @Done
@@ -74,7 +75,7 @@ ReceiveMandatoryItem:
                 sndCom  MUSIC_ITEM
                 txt     213             ; "{NAME} received the{N}{ITEM}."
                 jsr     FadeOut_WaitForP1Input
-                jsr     (WaitForPlayerInput).w
+                ;jsr     (WaitForPlayerInput).w ; FIX
                 clsTxt
                 clr.w   d0
 @Done:
