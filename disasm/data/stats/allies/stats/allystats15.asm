@@ -19,10 +19,10 @@ AllyStats15:    forClass  PRST
                     33, AURA, &
                     38, AURA|LV2, &
                     42, BLAST|LV4, &
-                    46, AURA|LV3, &
-                    50, BOOST|LV3, &
-                    52, HEAL|LV4, &
-                    55, AURA|LV4
+                    45, AURA|LV3, &
+                    47, BOOST|LV3, &
+                    49, HEAL|LV4, &
+                    52, AURA|LV4
                 
                 forClass  VICR
                 hpGrowth  33, 92, LATE

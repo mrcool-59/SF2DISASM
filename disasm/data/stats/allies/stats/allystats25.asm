@@ -19,6 +19,6 @@ AllyStats25:    forClass  MMNK
                     36, HEAL|LV3, &
                     39, BOOST|LV2, &
                     42, BLAST|LV4, &
-                    46, HEAL|LV4, &
-                    50, BOOST|LV3
+                    45, HEAL|LV4, &
+                    48, BOOST|LV3
                 

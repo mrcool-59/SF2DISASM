@@ -16,11 +16,11 @@ AllyStats31:    forClass  CLASS_34	; Gold Dragon
                     34, THUNDER_BREATH|LV3, &
                     36, SLEEP|LV1, &
                     39, AURA|LV3, &
-					41, BOLT|LV4, &
-                    43, THUNDER_BREATH|LV4, &
+                    41, THUNDER_BREATH|LV4, &
+					43, BOLT|LV4, &
                     46, SLEEP|LV2, &
-                    50, AURA|LV4, &
-                    52, SLEEP|LV3
+                    49, SLEEP|LV3, &
+                    50, AURA|LV4
 					
 
 table_SunnyBattle4Stats:

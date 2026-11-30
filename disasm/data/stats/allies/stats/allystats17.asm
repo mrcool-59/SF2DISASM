@@ -15,14 +15,14 @@ AllyStats17:    forClass  MAGE
                     21, FREEZE|LV3, &
                     25, DESOUL, &
                     28, BOLT, &
-                    31, BLAZE|LV3, &
-                    35, BOLT|LV2, &
+                    30, BLAZE|LV3, &
+                    34, BOLT|LV2, &
                     38, FREEZE|LV4, &
                     40, DESOUL|LV2, &
                     42, BLAZE|LV4, &
-                    45, BOLT|LV3, &
-                    50, BOLT|LV4, &
-                    55, DESOUL|LV3
+                    44, BOLT|LV3, &
+                    48, BOLT|LV4, &
+                    52, DESOUL|LV3
                 
                 forClass  WIZ
                 hpGrowth  25, 75, LINEAR
@@ -45,6 +45,6 @@ AllyStats17:    forClass  MAGE
                     32, DAO|LV2, &
                     36, APOLLO|LV2, &
                     40, ATLAS, &
-                    45, NEPTUN|LV2, &
-                    49, ATLAS|LV2
+                    43, NEPTUN|LV2, &
+                    47, ATLAS|LV2
                 

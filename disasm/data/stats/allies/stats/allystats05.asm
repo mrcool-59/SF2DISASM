@@ -19,7 +19,7 @@ AllyStats05:    forClass  THIF
                     24, KATON, &
                     29, KATON|LV2, &
                     34, RAIJIN, &
-                    39, RAIJIN|LV2, &
-                    45, KATON|LV3, &
-                    52, RAIJIN|LV3
+                    38, RAIJIN|LV2, &
+                    44, KATON|LV3, &
+                    51, RAIJIN|LV3
                 

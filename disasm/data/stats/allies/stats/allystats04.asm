@@ -18,7 +18,7 @@ AllyStats04:    forClass  MAGE
                     28, FREEZE|LV3, &
                     38, BLAZE|LV4, &
 					43, FREEZE|LV4, &
-                    50, MUDDLE|LV2
+                    48, MUDDLE|LV2
                 
                 forClass  WIZ
                 hpGrowth  26, 77, LATE
@@ -39,8 +39,8 @@ AllyStats04:    forClass  MAGE
                     24, APOLLO, &
                     27, NEPTUN, &
                     32, DAO|LV2, &
-                    37, APOLLO|LV2, &
-                    41, ATLAS, &
-                    46, NEPTUN|LV2, &
-                    52, ATLAS|LV2
+                    36, APOLLO|LV2, &
+                    40, ATLAS, &
+                    44, NEPTUN|LV2, &
+                    49, ATLAS|LV2
                 

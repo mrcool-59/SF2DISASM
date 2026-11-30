@@ -20,9 +20,9 @@ AllyStats01:    forClass  PRST
                     32, DETOX|LV3, &
                     37, BLAST|LV4, &
                     40, SLOW|LV2, &
-                    45, HEAL|LV4, &
-                    50, DETOX|LV4, &
-                    55, SLOW|LV3
+                    44, HEAL|LV4, &
+                    48, DETOX|LV4, &
+                    53, SLOW|LV3
 					
                 forClass  VICR
                 hpGrowth  30, 84, LINEAR

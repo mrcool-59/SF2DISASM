@@ -20,7 +20,7 @@ AllyStats27:    forClass  WIZ
                     36, FREEZE|LV4, &
                     38, BOLT|LV3, &
                     40, BLAZE|LV4, &
-                    43, SLEEP|LV2, &
-                    46, BOLT|LV4, &
-                    50, SLEEP|LV3
+                    42, SLEEP|LV2, &
+                    44, BOLT|LV4, &
+                    46, SLEEP|LV3
                 

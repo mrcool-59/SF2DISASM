@@ -18,9 +18,9 @@ AllyStats30:    forClass  CLASS_32	; Phoenix Kid
                     36, KATON|LV2, &
                     42, BLAST|LV4, &
                     45, KATON|LV3, &
-                    48, DETOX|LV3, &
-                    50, HEAL|LV4, &
-                    55, KATON|LV4
+                    47, DETOX|LV3, &
+                    49, HEAL|LV4, &
+                    53, KATON|LV4
 					
                 forClass  CLASS_33	; Phoenix
                 hpGrowth  35, 95, LINEAR

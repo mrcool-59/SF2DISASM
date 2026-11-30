@@ -14,6 +14,6 @@ AllyStats21:    forClass  SORC
                     35, APOLLO|LV2, &
                     38, NEPTUN, &
                     41, ATLAS, &
-                    45, NEPTUN|LV2, &
-                    50, ATLAS|LV2
+                    44, NEPTUN|LV2, &
+                    47, ATLAS|LV2
                 
