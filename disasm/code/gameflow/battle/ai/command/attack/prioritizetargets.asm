@@ -160,6 +160,20 @@ PrioritizeTargetsForAttackAiCommand:
                 andi.w  #SPELLENTRY_MASK_INDEX,d1
                 cmpi.w  #SPELL_NOTHING,d1
                 beq.w   @CollectLoop
+				
+                ; Is spell disallowed from being cast when the caster is confused?
+                movem.w d1,-(sp)
+                bsr.w   IsCombatantConfused
+                tst.b   d1
+                movem.w (sp)+,d1
+				beq.s	@NotConfused
+				
+				; Caster is confused
+                lea     table_AiExcludedWhenConfusedAttackSpells(pc), a0
+                clr.w   d2
+                jsr     (FindSpecialPropertyBytesAddressForObject).w
+                bcc.s   @CollectLoop
+			@NotConfused:
 
                 ; Check whether the spell is an attack-type spell.
                 ; Pass the full spell entry (with level).
