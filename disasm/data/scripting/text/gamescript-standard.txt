@@ -350,7 +350,7 @@
 0348=015C={CLEAR}{SPELL} expired.{N}Agility and defense{N}return to normal.{D3}
 0349=015D={CLEAR}{SPELL} expired.{N}Agility and defense{N}return to normal.{D3} *
 0350=015E={CLEAR}{SPELL} expired.{N}Attack returns to normal.{D3}
-0351=015F={CLEAR}{SPELL} expired.{N}{NAME} is no longer{N}silenced.{D3}
+0351=015F={CLEAR}{NAME} is no longer{N}silenced.{D3}
 0352=0160={CLEAR}{SPELL} expired.{N}Magic curtain around{N}{NAME} has vanished.{D3}
 0353=0161={CLEAR}{SPELL} expired.{N}The deep haze around{N}{NAME} has vanished.{D3}
 0354=0162={CLEAR}{NAME} has awakened.{D3}

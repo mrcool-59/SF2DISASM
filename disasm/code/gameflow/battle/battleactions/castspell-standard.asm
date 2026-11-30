@@ -143,33 +143,44 @@ spellEffect_Heal:
 spellEffect_Detox:
                 
                 module
+				movem.w d3,-(sp)
                 move.b  (a5),d0
-                jsr     GetStatusEffects
+                jsr     GetStatusEffects	; d1 = status effects bits
                 clr.b   d2
                 tst.w   ((BATTLESCENE_SPELL_LEVEL-$1000000)).w
-                cmpi.w  #0,((BATTLESCENE_SPELL_LEVEL-$1000000)).w ; useless compare instruction
-                beq.w   @CurePoison     ; if spell level 1, cure Poison
-                                        ; else if spell level 2, cure Poison and Stun 
-                                        ; otherwise, cure Poison, Stun, and Curse
+                beq.w   @CurePoison     ; if spell level 1, cure Poison only
                 cmpi.w  #1,((BATTLESCENE_SPELL_LEVEL-$1000000)).w
-                
-                ; Cure Curse
-                beq.w   @CureStun
-                bclr    #STATUSEFFECT_BIT_CURSE,d1
+                beq.w   @CureSleep		; if spell level 2, cure Poison, Sleep, Stun only
+				; Otherwise, cure Poison, Sleep, Stun, Silence, Muddle
+
+                ; Cure Muddle
+				move.w  d1,d3			; d3 = copy of status effects bits
+                andi.w  #STATUSEFFECT_CONFUSION_MASK,d1
+				cmp.w   d1,d3
+                beq.s   @CureSilence
+                ori.b   #16,d2           ; D2 = bit 4 set if muddle was cured
+@CureSilence:
+				move.w  d1,d3			; d3 = copy of status effects bits
+                andi.w  #STATUSEFFECT_SILENCE_MASK,d1
+				cmp.w   d1,d3
+                beq.s   @CureSleep
+                ori.b   #8,d2           ; D2 = bit 3 set if silence was cured
+@CureSleep:
+				move.w  d1,d3			; d3 = copy of status effects bits
+                andi.w  #STATUSEFFECT_SLEEP_MASK,d1
+				cmp.w   d1,d3
                 beq.s   @CureStun
-                ori.b   #4,d2           ; D2 = bit 2 set if curse was cured
+                ori.b   #4,d2           ; D2 = bit 2 set if sleep was cured
 @CureStun:
-                
                 bclr    #STATUSEFFECT_BIT_STUN,d1
                 beq.s   @CurePoison
                 ori.b   #2,d2           ; D2 = bit 1 set if stun was cured
 @CurePoison:
-                
                 bclr    #STATUSEFFECT_BIT_POISON,d1
                 beq.s   @CheckIfAnyStatusEffectWasCured
                 ori.b   #1,d2           ; D2 = bit 0 set if poison was cured
+
 @CheckIfAnyStatusEffectWasCured:
-                
                 tst.b   d2
                 beq.w   @Ineffective
                 btst    #COMBATANT_BIT_ENEMY,d0
@@ -177,30 +188,34 @@ spellEffect_Detox:
                 executeAllyReaction #0,#0,d1,#2 ; HP change (signed), MP change (signed), Status Effects, Flags
                 bra.s   @GiveEXP
 @Enemy:
-                
                 executeEnemyReaction #0,#0,d1,#2 ; HP change (signed), MP change (signed), Status Effects, Flags
 @GiveEXP:
-                
                 bsr.w   battlesceneScript_AddStatusEffectSpellExp
                 
                 ; Check if Poison was cured
                 btst    #0,d2
                 beq.s   @CheckIfStunWasCured
-                displayMessage #MESSAGE_BATTLE_IS_NO_LONGER_POISONED,d0,#0,#0 
-                                                        ; Message, Combatant, Item or Spell, Number
+                displayMessage #MESSAGE_BATTLE_IS_NO_LONGER_POISONED,d0,#0,#0 ; Message, Combatant, Item or Spell, Number
+				
 @CheckIfStunWasCured:
-                
                 btst    #1,d2
-                beq.s   @CheckIfCurseWasCured
-                displayMessage #MESSAGE_BATTLE_IS_NO_LONGER_STUNNED,d0,#0,#0 
-                                                        ; Message, Combatant, Item or Spell, Number
-@CheckIfCurseWasCured:
-                
+                beq.s   @CheckIfSleepWasCured
+                displayMessage #MESSAGE_BATTLE_IS_NO_LONGER_STUNNED,d0,#0,#0 ; Message, Combatant, Item or Spell, Number
+				
+@CheckIfSleepWasCured:
                 btst    #2,d2
+                beq.s   @CheckIfSilenceCured
+                displayMessage #354,d0,#0,#0 ; "{CLEAR}{NAME} has awakened.{D3}"
+				
+@CheckIfSilenceCured:
+                btst    #3,d2
+                beq.s   @CheckIfMuddleCured
+                displayMessage #351,d0,#0,#0 ; "{CLEAR}{NAME} is no longer{N}silenced.{D3}"
+				
+@CheckIfMuddleCured:
+                btst    #4,d2
                 beq.s   @Skip
-                displayMessage #MESSAGE_BATTLE_IS_NO_LONGER_CURSED,d0,#0,#0 
-                                                        ; Message, Combatant, Item or Spell, Number
-                jsr     UnequipAllItemsIfNotCursed
+                displayMessage #355,d0,#0,#0 ; "{CLEAR}{NAME} is fine.{D3}"
 @Skip:
                 
                 bra.s   @UpdateStatusEffects
@@ -217,6 +232,7 @@ spellEffect_Detox:
 
     ; End of function spellEffect_Detox
 
+				movem.w (sp)+,d3
                 modend
 
 ; =============== S U B R O U T I N E =======================================
