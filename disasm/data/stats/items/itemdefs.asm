@@ -1144,7 +1144,7 @@ table_ItemDefinitions:
                 range        1, 1
                 price        17000
                 itemType     WEAPON|RARE|CURSED|BREAKABLE
-                useSpell     DESOUL
+                useSpell     DESOUL|LV2
                 equipEffects INCREASE_ATT, 50, &
                              DECREASE_DEF, 5, &
                              NONE, 0, &
