@@ -2464,7 +2464,7 @@ table_EnemyDefinitions:
                 spellPower ENHANCED
                 level    99
                 maxHp    250
-                maxMp    200
+                maxMp    150
                 baseAtt  45
                 baseDef  55
                 baseAgi  (63+128)

@@ -123,7 +123,7 @@ table_SpellDefinitions:
                 mpCost     4
                 animation  BUFF1
                 properties TYPE_SUPPORT|TARGET_TEAMMATES|AFFECTEDBYSILENCE
-                range      0, 1
+                range      0, 2
                 radius     0
                 power      15
                 
@@ -139,7 +139,7 @@ table_SpellDefinitions:
                 mpCost     20
                 animation  BUFF1|VARIATION3
                 properties TYPE_SUPPORT|TARGET_TEAMMATES|AFFECTEDBYSILENCE
-                range      0, 2
+                range      0, 3
                 radius     2
                 power      15
                 
@@ -187,7 +187,7 @@ table_SpellDefinitions:
                 mpCost     25
                 animation  BUFF1|VARIATION3
                 properties TYPE_SUPPORT|TARGET_TEAMMATES|AFFECTEDBYSILENCE
-                range      1, 2
+                range      1, 3
                 radius     2
                 power      15
                 
@@ -197,6 +197,14 @@ table_SpellDefinitions:
                 properties TYPE_SUPPORT|AFFECTEDBYSILENCE
                 range      1, 2
                 radius     1
+                power      0
+                
+                entry      DISPEL|LV2   ; DISPEL 2
+                mpCost     15
+                animation  DEBUFF1
+                properties TYPE_SUPPORT|AFFECTEDBYSILENCE
+                range      1, 2
+                radius     2
                 power      0
                 
                 entry      MUDDLE       ; MUDDLE 1
@@ -235,12 +243,12 @@ table_SpellDefinitions:
                 mpCost     30
                 animation  DESOUL|VARIATION2
                 properties TYPE_ATTACK|AFFECTEDBYSILENCE
-                range      1, 2
+                range      1, 3
                 radius     2
                 power      0
                 
                 entry      SLEEP        ; SLEEP 1
-                mpCost     10
+                mpCost     9
                 animation  DEBUFF1|VARIATION3
                 properties TYPE_SUPPORT|AFFECTEDBYSILENCE
                 range      1, 2
@@ -248,7 +256,7 @@ table_SpellDefinitions:
                 power      0
                 
                 entry      SLEEP|LV2    ; SLEEP 2
-                mpCost     20
+                mpCost     16
                 animation  DEBUFF1|VARIATION3
                 properties TYPE_SUPPORT|AFFECTEDBYSILENCE
                 range      1, 2
@@ -256,7 +264,7 @@ table_SpellDefinitions:
                 power      0
                 
                 entry      SLEEP|LV3    ; SLEEP 3
-                mpCost     40
+                mpCost     30
                 animation  DEBUFF1|VARIATION3
                 properties TYPE_SUPPORT|TARGET_TEAMMATES|AFFECTEDBYSILENCE
                 range      0, 0
@@ -488,7 +496,7 @@ table_SpellDefinitions:
                 power      56
                 
                 entry      DEMON        ; DEMON 1
-                mpCost     0
+                mpCost     15
                 animation  DEMON_BREATH
                 properties TYPE_ATTACK
                 range      1, 2
@@ -496,7 +504,7 @@ table_SpellDefinitions:
                 power      35
                 
                 entry      DEMON|LV2    ; DEMON 2
-                mpCost     0
+                mpCost     20
                 animation  DEMON_BREATH|VARIATION2
                 properties TYPE_ATTACK
                 range      1, 3
@@ -808,7 +816,7 @@ table_SpellDefinitions:
                 power      255
                 
                 entry      ODDEYE       ; ODDEYE 1
-                mpCost     0
+                mpCost     10
                 animation  ODD_EYE_BEAM
                 properties TYPE_ATTACK
                 range      1, 3
