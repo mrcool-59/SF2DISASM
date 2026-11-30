@@ -48,9 +48,9 @@ table_ExpectedLevelForBattles:
 	dc.b  40 ; BATTLE_VERSUS_GESHP: equ 38
 	dc.b  41 ; BATTLE_TO_ANCIENT_SHRINE: equ 39
 	dc.b  43 ; BATTLE_VERSUS_ODD_EYE: equ 40
-	dc.b  44 ; BATTLE_OUTSIDE_ANCIENT_TOWER: equ 41
-	dc.b  46 ; BATTLE_VERSUS_GALAM: equ 42
-	dc.b  48 ; BATTLE_VERSUS_ZEON: equ 43
+	dc.b  45 ; BATTLE_OUTSIDE_ANCIENT_TOWER: equ 41
+	dc.b  47 ; BATTLE_VERSUS_GALAM: equ 42
+	dc.b  50 ; BATTLE_VERSUS_ZEON: equ 43
 	dc.b  25 ; BATTLE_FAIRY_WOODS: equ 44
 	dc.b  32 ; BATTLE_INSIDE_SUNNY_CAVE: equ 45
 	dc.b   1 ; Unused (46)
