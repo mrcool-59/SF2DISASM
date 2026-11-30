@@ -544,7 +544,7 @@ table_EnemyDefinitions:
                 baseDef  40
                 baseAgi  34
                 baseMov  5
-                baseresistance WIND_NONE|LIGHTNING_NONE|ICE_MINOR|FIRE_NONE|NEUTRAL_NONE|STATUS_MINOR
+                baseresistance WIND_NONE|LIGHTNING_NONE|ICE_MINOR|FIRE_WEAKNESS|NEUTRAL_NONE|STATUS_MINOR
                 baseProwess    CRITICAL_POISON|DOUBLE_1IN32|COUNTER_1IN16
                 items &
                     NOTHING, &
@@ -719,7 +719,7 @@ table_EnemyDefinitions:
                 baseDef  46
                 baseAgi  43
                 baseMov  5
-                baseresistance WIND_NONE|LIGHTNING_NONE|ICE_NONE|FIRE_NONE|NEUTRAL_NONE|STATUS_MAJOR
+                baseresistance WIND_NONE|LIGHTNING_NONE|ICE_MAJOR|FIRE_WEAKNESS|NEUTRAL_NONE|STATUS_MAJOR
                 baseProwess    CRITICAL_POISON|DOUBLE_1IN16|COUNTER_1IN16
                 items &
                     NOTHING, &
@@ -819,7 +819,7 @@ table_EnemyDefinitions:
                 baseDef  51
                 baseAgi  46
                 baseMov  5
-                baseresistance WIND_NONE|LIGHTNING_NONE|ICE_NONE|FIRE_NONE|NEUTRAL_NONE|STATUS_MAJOR
+                baseresistance WIND_NONE|LIGHTNING_WEAKNESS|ICE_NONE|FIRE_NONE|NEUTRAL_NONE|STATUS_MAJOR
                 baseProwess    CRITICAL_STUN|DOUBLE_1IN16|COUNTER_1IN16
                 items &
                     NOTHING, &
@@ -869,7 +869,7 @@ table_EnemyDefinitions:
                 baseDef  62
                 baseAgi  50
                 baseMov  4
-                baseresistance WIND_NONE|LIGHTNING_MINOR|ICE_WEAKNESS|FIRE_NONE|NEUTRAL_NONE|STATUS_MINOR
+                baseresistance WIND_NONE|LIGHTNING_NONE|ICE_WEAKNESS|FIRE_MINOR|NEUTRAL_NONE|STATUS_MINOR
                 baseProwess    CRITICAL_POISON|DOUBLE_1IN8|COUNTER_1IN8
                 items &
                     NOTHING, &
@@ -944,7 +944,7 @@ table_EnemyDefinitions:
                 baseDef  51
                 baseAgi  60
                 baseMov  6
-                baseresistance WIND_MAJOR|LIGHTNING_MAJOR|ICE_NONE|FIRE_NONE|NEUTRAL_NONE|STATUS_MINOR
+                baseresistance WIND_MAJOR|LIGHTNING_MAJOR|ICE_NONE|FIRE_NONE|NEUTRAL_NONE|STATUS_NONE
                 baseProwess    CRITICAL_SLEEP|DOUBLE_1IN16|COUNTER_1IN16
                 items &
                     NOTHING, &
@@ -969,7 +969,7 @@ table_EnemyDefinitions:
                 baseDef  53
                 baseAgi  55
                 baseMov  4
-                baseresistance WIND_NONE|LIGHTNING_MINOR|ICE_WEAKNESS|FIRE_MAJOR|NEUTRAL_NONE|STATUS_MINOR
+                baseresistance WIND_NONE|LIGHTNING_NONE|ICE_WEAKNESS|FIRE_MAJOR|NEUTRAL_NONE|STATUS_MINOR
                 baseProwess    CRITICAL150_1IN8|DOUBLE_1IN8|COUNTER_1IN8
                 items &
                     NOTHING, &
@@ -1269,7 +1269,7 @@ table_EnemyDefinitions:
                 baseDef  45
                 baseAgi  48
                 baseMov  7
-                baseresistance WIND_WEAKNESS|LIGHTNING_WEAKNESS|ICE_MINOR|FIRE_WEAKNESS|NEUTRAL_NONE|STATUS_MAJOR
+                baseresistance WIND_WEAKNESS|LIGHTNING_WEAKNESS|ICE_MINOR|FIRE_WEAKNESS|NEUTRAL_NONE|STATUS_MINOR
                 baseProwess    CRITICAL150_1IN8|DOUBLE_1IN16|COUNTER_1IN16
                 items &
                     NOTHING, &
@@ -1319,7 +1319,7 @@ table_EnemyDefinitions:
                 baseDef  50
                 baseAgi  53
                 baseMov  6
-                baseresistance WIND_NONE|LIGHTNING_NONE|ICE_MAJOR|FIRE_WEAKNESS|NEUTRAL_NONE|STATUS_MINOR
+                baseresistance WIND_NONE|LIGHTNING_NONE|ICE_MAJOR|FIRE_WEAKNESS|NEUTRAL_NONE|STATUS_MAJOR
                 baseProwess    CRITICAL150_1IN8|DOUBLE_1IN32|COUNTER_1IN16
                 items &
                     NOTHING, &
@@ -1344,7 +1344,7 @@ table_EnemyDefinitions:
                 baseDef  50
                 baseAgi  55
                 baseMov  6
-                baseresistance WIND_NONE|LIGHTNING_WEAKNESS|ICE_NONE|FIRE_MINOR|NEUTRAL_NONE|STATUS_MINOR
+                baseresistance WIND_WEAKNESS|LIGHTNING_WEAKNESS|ICE_NONE|FIRE_MINOR|NEUTRAL_NONE|STATUS_MINOR
                 baseProwess    CRITICAL_MAGIC_DRAIN|DOUBLE_1IN32|COUNTER_1IN16
                 items &
                     NOTHING, &
@@ -1394,7 +1394,7 @@ table_EnemyDefinitions:
                 baseDef  47
                 baseAgi  59
                 baseMov  7
-                baseresistance WIND_NONE|LIGHTNING_NONE|ICE_NONE|FIRE_MAJOR|NEUTRAL_NONE|STATUS_MAJOR
+                baseresistance WIND_NONE|LIGHTNING_WEAKNESS|ICE_NONE|FIRE_MAJOR|NEUTRAL_NONE|STATUS_MINOR
                 baseProwess    CRITICAL150_1IN8|DOUBLE_1IN16|COUNTER_1IN8
                 items &
                     NOTHING, &
@@ -1419,7 +1419,7 @@ table_EnemyDefinitions:
                 baseDef  46
                 baseAgi  61
                 baseMov  6
-                baseresistance WIND_NONE|LIGHTNING_WEAKNESS|ICE_MINOR|FIRE_MAJOR|NEUTRAL_NONE|STATUS_MAJOR
+                baseresistance WIND_WEAKNESS|LIGHTNING_WEAKNESS|ICE_MINOR|FIRE_MAJOR|NEUTRAL_NONE|STATUS_MAJOR
                 baseProwess    CRITICAL_SLOW|DOUBLE_1IN32|COUNTER_1IN16
                 items &
                     NOTHING, &
@@ -1669,7 +1669,7 @@ table_EnemyDefinitions:
                 baseDef  56
                 baseAgi  45
                 baseMov  4
-                baseresistance WIND_NONE|LIGHTNING_WEAKNESS|ICE_NONE|FIRE_NONE|NEUTRAL_NONE|STATUS_MAJOR
+                baseresistance WIND_NONE|LIGHTNING_WEAKNESS|ICE_NONE|FIRE_NONE|NEUTRAL_NONE|STATUS_MINOR
                 baseProwess    CRITICAL150_1IN32|DOUBLE_1IN16|COUNTER_1IN32
                 items &
                     BUSTER_SHOT|EQUIPPED, &
@@ -1694,7 +1694,7 @@ table_EnemyDefinitions:
                 baseDef  57
                 baseAgi  55
                 baseMov  7
-                baseresistance WIND_NONE|LIGHTNING_NONE|ICE_NONE|FIRE_NONE|NEUTRAL_NONE|STATUS_MINOR
+                baseresistance WIND_NONE|LIGHTNING_NONE|ICE_NONE|FIRE_NONE|NEUTRAL_NONE|STATUS_NONE
                 baseProwess    CRITICAL150_1IN8|DOUBLE_1IN16|COUNTER_1IN32
                 items &
                     BUSTER_SHOT|EQUIPPED, &
@@ -1869,7 +1869,7 @@ table_EnemyDefinitions:
                 baseDef  44
                 baseAgi  51
                 baseMov  6
-                baseresistance WIND_WEAKNESS|LIGHTNING_MINOR|ICE_MINOR|FIRE_NONE|NEUTRAL_NONE|STATUS_IMMUNITY
+                baseresistance WIND_WEAKNESS|LIGHTNING_NONE|ICE_MINOR|FIRE_NONE|NEUTRAL_NONE|STATUS_IMMUNITY
                 baseProwess    CRITICAL150_1IN32|DOUBLE_1IN32|COUNTER_1IN16
                 items &
                     FLAIL|EQUIPPED, &
@@ -1919,7 +1919,7 @@ table_EnemyDefinitions:
                 baseDef  50
                 baseAgi  65
                 baseMov  6
-                baseresistance WIND_NONE|LIGHTNING_MINOR|ICE_MAJOR|FIRE_NONE|NEUTRAL_NONE|STATUS_IMMUNITY
+                baseresistance WIND_NONE|LIGHTNING_NONE|ICE_MAJOR|FIRE_NONE|NEUTRAL_NONE|STATUS_IMMUNITY
                 baseProwess    CRITICAL150_1IN32|DOUBLE_1IN32|COUNTER_1IN16
                 items &
                     MYSTERY_STAFF|EQUIPPED, &
