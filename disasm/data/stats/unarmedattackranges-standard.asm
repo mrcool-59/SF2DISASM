@@ -20,5 +20,6 @@ table_UnarmedAttackRangesForEnemies:
                 
                 dc.b ENEMY_KRAKEN_ARM, 1, 2
                 dc.b ENEMY_KRAKEN_HEAD, 1, 3
+                dc.b ENEMY_ZEON, 1, 3
                 
                 tableEnd.b
