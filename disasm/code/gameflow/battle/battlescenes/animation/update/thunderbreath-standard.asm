@@ -3,6 +3,9 @@
 x_player = 62
 y_player = 72
 
+x_player_sdrg = 58
+y_player_sdrg = 77
+
 x_enemy = 82
 y_enemy = 77
 
@@ -41,16 +44,23 @@ spellanimationUpdate_ThunderBreath:
 				beq.s   @SkipFlash
                 bsr.w   UpdateSpellPaletteFlash
 @SkipFlash:
-				move.w	#x_player,d2		; d2 = X position of the complex graphic
-				move.w  #y_player,d3		; d3 = Y position of the complex graphic
-                lea     graphic_ThunderBreath_RightToLeft(pc), a0
-				
-				btst    #SPELLANIMATION_BIT_MIRRORED,((SPELLANIMATION_VARIATION_AND_MIRRORED_BIT-$1000000)).w
-				beq.s   @NotEnemy
-				move.w	#x_enemy,d2
-				move.w  #y_enemy,d3
+				; Check if it's an enemy cast first
                 lea     graphic_ThunderBreath_LeftToRight(pc), a0
-@NotEnemy:
+				move.w	#x_enemy,d2		; d2 = X position of the complex graphic
+				move.w  #y_enemy,d3		; d3 = Y position of the complex graphic
+				btst    #SPELLANIMATION_BIT_MIRRORED,((SPELLANIMATION_VARIATION_AND_MIRRORED_BIT-$1000000)).w
+				bne.s   @PositionSet
+				
+				; Past this point, we use either player position or player SDRG position
+                lea     graphic_ThunderBreath_RightToLeft(pc), a0
+				move.w	#x_player_sdrg,d2
+				move.w  #y_player_sdrg,d3
+                move.w  ((BATTLESCENE_ALLYBATTLESPRITE-$1000000)).w,d6
+                cmpi.w  #ALLYBATTLESPRITE_SDRG,d6
+                beq.s   @PositionSet
+				move.w	#x_player,d2
+				move.w  #y_player,d3
+@PositionSet:
 				cmp.w   #5,2(a5)
 				bge.s   @NoHideGraphic
 				move.w	#256,d3				; Hide graphic for a few frames before the next sound effect pulse

@@ -43,24 +43,28 @@ table_RandomAttackSpellsForEnemies:
 ; Spell roulette mechanic (for SDRG class)
 table_SpellRoulette:
 				; (Header) Number of entries, number of rolls before failure, spell in case of failure
-				dc.b 17, 20, SPELL_KIWI|SPELL_LV4
+				dc.b 21, 20, SPELL_KIWI|SPELL_LV4
 				
 				; Min level, max level, spell entry
                 dc.b 20, 25, SPELL_SNOW|SPELL_LV1
+                dc.b 20, 27, SPELL_THUNDER_BREATH|SPELL_LV1
                 dc.b 20, 29, SPELL_KIWI|SPELL_LV1
-                dc.b 20, 29, SPELL_BOLT|SPELL_LV2
-                dc.b 20, 37, SPELL_BLAST|SPELL_LV3
+                dc.b 20, 31, SPELL_BOLT|SPELL_LV2
+                dc.b 20, 38, SPELL_BLAST|SPELL_LV3
                 dc.b 22, 39, SPELL_BLAZE|SPELL_LV3
                 dc.b 24, 41, SPELL_FREEZE|SPELL_LV3
                 dc.b 26, 33, SPELL_SNOW|SPELL_LV2
+                dc.b 28, 35, SPELL_THUNDER_BREATH|SPELL_LV2
                 dc.b 30, 37, SPELL_KIWI|SPELL_LV2
-                dc.b 30, 47, SPELL_BOLT|SPELL_LV3
+                dc.b 32, 47, SPELL_BOLT|SPELL_LV3
                 dc.b 34, 43, SPELL_SNOW|SPELL_LV3
+                dc.b 36, 44, SPELL_THUNDER_BREATH|SPELL_LV3
                 dc.b 38, 45, SPELL_KIWI|SPELL_LV3
-                dc.b 38, 99, SPELL_BLAST|SPELL_LV4
+                dc.b 39, 99, SPELL_BLAST|SPELL_LV4
                 dc.b 40, 99, SPELL_BLAZE|SPELL_LV4
                 dc.b 42, 99, SPELL_FREEZE|SPELL_LV4
                 dc.b 44, 99, SPELL_SNOW|SPELL_LV4
+                dc.b 45, 99, SPELL_THUNDER_BREATH|SPELL_LV4
                 dc.b 46, 99, SPELL_KIWI|SPELL_LV4
                 dc.b 48, 99, SPELL_BOLT|SPELL_LV4
 
